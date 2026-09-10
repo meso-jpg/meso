@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        (function sall(surf=[[]], sum=[]){
+           var temp = [];
+           //var mysum = [];
+           var name = prompt('Enter movie name');
+           if (name != 'stop'){
+            temp.push(name);
+           var platform = prompt('Venue name');
+            temp.push(platform);
+           var price = prompt('Amount');
+            temp.push(parseInt(price));
+            sum.push(parseInt(price));
+            console.log(sum);
+            nsum = 0
+            for (var i = 0; i < sum.length; i++) {
+                nsum += sum[i];
+                
+            }
+            console.log(temp);
+            console.log("total price is====", nsum);
+        sall(surf,sum);
+        //console.log(sall.push(temp));
+           }
+           else {
+            console.log(surf);
+            //console.log("total price is====", nsum);
+           }
+  
+})();
+    </script>
+</body>
+</html>
